@@ -1,0 +1,9 @@
+comparison,point,lo95,hi95,prob_savings_positive
+VPD rule vs Never augment,-167.0,-218.0,-116.0,0.0
+Historical risk vs Never augment,-46.0,-94.0,3.0,0.0318
+Logistic regression vs Never augment,261.0,99.0,428.0,0.9998
+Random forest vs Never augment,452.0,295.0,619.0,1.0
+XGBoost vs Never augment,432.0,275.0,595.0249999999996,1.0
+Random forest minus XGBoost,20.0,-84.0,125.0,0.6362
+Random forest minus Logistic regression,191.0,70.0,309.02499999999964,0.9998
+XGBoost minus Logistic regression,171.0,46.0,294.0,0.9966
